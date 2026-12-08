@@ -10,12 +10,12 @@ A pose in QuickyHug is a pair of animations: one for each of you. This page show
 
 ## The pose menu
 
-Click **Poses** on the HUD. The menu works like a sitter menu:
+Click the menu button **☰** on the HUD: during a hug it opens the pose menu directly. Without a hug, **[PARTNER]** in the main menu opens it after you chose your partner, and **[SETTINGS] > [POSES]** opens the edit dialog (see below). The menu works like a sitter menu:
 
 - Buttons with a star, like `Standing*`, open a submenu.
 - `New*` holds poses that are not sorted into a menu yet. It only appears while it has poses.
 - **[BACK]** goes one menu up, **[CANCEL]** closes the menu, `<<<` and `>>>` turn the page.
-- **[POSES]** opens the edit dialog for the menu you are in (owner only).
+- **[POSES]** opens the edit dialog for the menu you are in. It appears only in the lists of Delete Pose, Rename Pose and Move Pose, not when you choose a pose.
 
 The menu opens where your current pose is.
 
@@ -23,7 +23,7 @@ The menu opens where your current pose is.
 
 The easiest way. The box finds out which animation is whose and adds the pose for you.
 
-1. Click **Settings > Add Pose > Hug Box**. The box appears in front of you. You need rez rights on the land.
+1. Click **☰ > [ADD POSE] > Hug Box** (without a hug). The box appears in front of you. You need rez rights on the land.
 2. Drag the two animations from your inventory onto the box (hold **Ctrl** while dragging).
 3. Touch the box. It sends both animations to your HUD, the pose is added, and the box disappears with a few hearts.
 
@@ -68,25 +68,23 @@ Put a notecard named **`QH-Menu`** into the box together with any number of anim
 
 1. Drag the two animations into the HUD's contents (rez the HUD on the ground, **Edit > Contents**).
 2. Named `<name>-male` and `<name>-female`, they become a pose by themselves.
-3. Any other names: **Settings > Add Pose > Pair Anims** asks for your animation, your hug partner's animation and a name.
+3. Any other names: **☰ > [ADD POSE] > Pair Anims** asks for your animation, your hug partner's animation and a name. The lists show only animations that are not in a pose yet; **All** shows every animation, **[BACK]** goes one step back.
 
 New poses land in `New*` and are reported in chat.
 
 ## Editing poses and menus
 
-Open the menu you want to change and click **[POSES]**.
+Without a hug, open **☰ > [SETTINGS] > [POSES]**: that edits the main menu. For a submenu, open it in a pose list (for example **Move Pose**) and click **[POSES]** there.
 
 | Button | What it does |
 |---|---|
 | Add Pose | how to add poses, with **Hug Box** and **Pair Anims** |
 | Delete Pose | removes a pose and its animations (if no other pose uses them). Paired poses can also be **Unpaired**: the animations stay. |
 | Rename Pose | the name on the button, at most 24 characters. Empty goes back to the file name. |
-| Settings | the settings dialog, also without a hug. **PG** there hides the menu named **Adult**. |
 | Move Pose | choose a pose, open the target menu and press **[HERE]**. Target `New*` takes it out of all menus. Afterwards the menu you came from opens again, so you can sort many poses in a row. |
 | New Menu | a submenu inside the menu you are in |
 | Rename Menu / Delete Menu | the menu you are in, so they only appear inside a submenu: open the submenu, then **[POSES]**. Deleting moves its poses and submenus one level up. |
 | Load Card | reads the `QH-Menu` notecard in the HUD |
-| Help | the help dialog: manual, support and versions, see [Help](quickyhug-manual.html#help) |
 
 ## Menu notecard `QH-Menu`
 

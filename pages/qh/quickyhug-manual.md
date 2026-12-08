@@ -10,7 +10,7 @@ QuickyHug is a hug HUD for two. You wear it, pick a pose and a partner nearby, a
 
 {% include note.html content="Draft. Screens and numbers follow HUD version 1.1." %}
 
-{% include important.html content="Before your first hug, set one debug setting in your viewer: <b>AvatarRotateThresholdSlow = 5</b> (default 60). Without it, small turns only show after several clicks, and you and your partner don't face each other exactly. Press <b>Ctrl + Alt + Shift + S</b>, type <b>Rotate</b> and change the value to <b>5</b>. Your partner should set it too. Step by step and RLV: <a href='quickyhug-viewer-settings.html'>Recommended viewer settings</a>." %}
+{% include important.html content="Before your first hug, set one debug setting in your viewer: <b>AvatarRotateThresholdSlow = 2</b> (default 60). Without it, small turns only show after several clicks, and you and your partner don't face each other exactly. Press <b>Ctrl + Alt + Shift + S</b>, type <b>Rotate</b> and change the value to <b>2</b>. Your partner should set it too. Step by step and RLV: <a href='quickyhug-viewer-settings.html'>Recommended viewer settings</a>." %}
 
 ## Wearing the HUD
 
@@ -20,8 +20,15 @@ QuickyHug is a hug HUD for two. You wear it, pick a pose and a partner nearby, a
 
 ## Starting a hug
 
-1. Click **Poses** (the ☰ button, 13 in the picture below) and choose a pose.
-2. If your last partner is still near you, the pose menu names them ("Choose a pose to hug ...") and the hug starts with them. To hug someone else, click **[PARTNER]**: the list of people within 20 m opens. Choose someone, or **Forget** to clear the last partner, and the pose menu comes back. **[CANCEL]** closes the list and keeps the partner. If your last partner is not near you, the list opens after you choose the pose.
+1. Click the menu button **☰** (13 in the picture below). Without a hug it opens the main menu:
+   - **[PARTNER]**: start a hug. The list of people within 20 m opens: choose your partner. Then the pose menu opens. A name marked **(allowed)** has already allowed the animation, so the hug starts without asking again.
+   - **[WALK]**: walk beside someone. Choose the person in the list; while they walk, you walk next to them, and when they stop, you stop. Your arrow keys pause it, so you can still step aside. With RLV you also accept their teleports. While it runs, the button is called **[STOP WALK]**. A hug ends it.
+   - **[ADD POSE]**: rezzes the Hug Box in front of you right away (see [Poses](quickyhug-poses.html)).
+   - **[FAST HUG]**: only when an animation whose name starts with `Standing@OpenHug` is in the HUD. You walk up to the nearest person and hug them from the front; they are not asked and not animated. With a distance in the name, like `Standing@OpenHug@80`, the two of you stand side by side instead of one above the other. The HUD panel appears: the arrows adjust the position and the HUD saves it like in a hug. **☰** opens the pose menu: choosing a pose asks the person for a real hug. The person and settings corners offer **End Hug** and **Reset Pos**, the off button ends the FastHug. Swap and Resync have no effect, the person plays no animation.
+   - **[SETTINGS]**: PG and **[POSES]** (edit, sort and load poses, see [Poses](quickyhug-poses.html)). **[HELP]** and **[CANCEL]**.
+
+   Each dialog opened from here has **[BACK]** to return to the main menu. During a hug, ☰ opens the pose menu directly.
+2. In the pose menu, choose the pose. It names your partner ("Choose a pose to hug ..."). To hug someone else, close it and use **[PARTNER]** in the main menu again.
 3. Your partner gets a permission request to be animated. Only once they accept does the hug start: following, lowering, camera and both animations, and the full HUD opens. If they decline or do not answer within about a minute (they get one reminder), there is no hug.
 
 Each of you plays one animation of the pose: you play yours (the one you marked as yours when adding the pose, or the one that fits your avatar), your partner the other one. **Swap** (4) trades them any time. Hugs between any two avatars work the same way.
@@ -145,15 +152,12 @@ Every move with the arrows (5, 6) and every turn (12, 14) is saved automatically
 
 | Button | What it does |
 |---|---|
-| RESYNC | same as 3 |
+| [POSES] | edit, sort and load poses, see [Poses](quickyhug-poses.html) |
 | Reset Pos | back to the default position for this pose (see above) |
 | Switch Lead | your partner leads and you follow them, or back (see below) |
-| SWAP | same as 4 |
-| Add Pose / Delete Pose / Rename Pose | manage poses, see [Poses and menus](quickyhug-poses.html) |
 | PG | hides the menu named **Adult** and everything in it, for you and your partner. The button shows the state: `PG: on` or `PG: off`. |
-| Help | same as 8 |
 
-Without a hug, open it from the pose menu with **[POSES] > Settings**. It then only shows the pose buttons, PG and Help.
+Without a hug, open it with **[SETTINGS]** in the main menu. It then shows **[POSES]** and PG; **[BACK]** in the pose editor returns here.
 
 ## Switch Lead: let your partner walk
 
